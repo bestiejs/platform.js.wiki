@@ -1,6 +1,6 @@
 ## Coming to v2.0.0
 
- * Place more common consumer Windows OS names before Windows Server names ([#112](https://github.com/bestiejs/platform.js/issues/112))
+ * Place more common consumer Windows OS names before Windows Server names *([#112](https://github.com/bestiejs/platform.js/issues/112))*
  * Rename "Microsoft Edge" to "Edge"
 
 ## Coming to v1.4.0
