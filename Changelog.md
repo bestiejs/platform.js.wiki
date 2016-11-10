@@ -1,9 +1,35 @@
-## <sup>1.3.1</sup>
+## 1.3.3
+#### *Nov 10, 2016* — [Diff](https://github.com/bestiejs/platform.js/compare/1.3.2...1.3.3) — [Docs](https://github.com/bestiejs/platform.js/blob/1.3.3/doc/README.md)
+
+ * Reverted breaking change from v1.3.2
+   - Placed more common consumer Windows OS names before Windows Server names
+   - New behaviour: Windows Server names are placed before consumer Windows OS names  
+     eg. "Windows 7 / Server 2008 R2" → "Windows Server 2008 R2 / 7"
+
+## 1.3.2
+#### *Nov 1, 2016* — [Diff](https://github.com/bestiejs/platform.js/compare/1.3.1...1.3.2) — [Docs](https://github.com/bestiejs/platform.js/blob/1.3.2/doc/README.md)
+
+ * Added Firefox on iOS and PaleMoon as browsers
+ * Added Windows 10, Chrome OS and OpenBSD as OSes
+ * Added Google Nexus devices as products
+ * Added EdgeHTML as a layout engine
+ * Placed more common consumer Windows OS names before Windows Server names  
+   eg. "Windows Server 2008 R2 / 7" → "Windows 7 / Server 2008 R2"  
+   **(Breaking change [#112](https://github.com/bestiejs/platform.js/issues/112); reverted in [v1.3.3](#133))**
+ * Set correct architecture for Chrome 39+ on Mac
+ * Exposed `window.platform` when loaded in the presence of an AMD loader
+ * Ensured that platform.js does not detect Node.js when used in a browserified module
+ * Added layout engine details for iOS browsers
+ * Improved detection of default Android browsers, IE Mobile 11, Firefox Mobile and Microsoft Edge
+ * Improved detection of Windows Phone 10
+ * Improved detection of Blink
+
+## 1.3.1
 #### *Jan 1, 2016* — [Diff](https://github.com/bestiejs/platform.js/compare/1.3.0...1.3.1) — [Docs](https://github.com/bestiejs/platform.js/blob/1.3.1/doc/README.md)
 
  * Added Microsoft Edge as a browser
 
-## <sup>1.3.0</sup>
+## 1.3.0
 #### *Dec 1, 2014* — [Diff](https://github.com/bestiejs/platform.js/compare/1.2.0...1.3.0) — [Docs](https://github.com/bestiejs/platform.js/blob/1.3.0/doc/README.md)
 
  * Added Safari 8.0, IE Tech Preview, IE Mobile 11, Breach and Opera Mini 8 as browsers
@@ -15,7 +41,7 @@
  * Renamed `"Windows Phone OS"` to `"Windows Phone"`
  * Removed desktop mode indicators for older Opera Mobile/Mini
 
-## <sup>1.2.0</sup>
+## 1.2.0
 #### *Jun 23, 2014* — [Diff](https://github.com/bestiejs/platform.js/compare/1.1.0...1.2.0) — [Docs](https://github.com/bestiejs/platform.js/blob/1.2.0/doc/README.md)
 
  * Added support for IE11 identifying as other browsers
@@ -24,7 +50,7 @@
  * Renamed "Windows Phone" to "Windows Phone OS" for consistency
  * Added special case of `platform.os.family` for Windows 7
 
-## <sup>1.1.0</sup>
+## 1.1.0
 #### *May 26, 2014* — [Diff](https://github.com/bestiejs/platform.js/compare/1.0.0...1.1.0) — [Docs](https://github.com/bestiejs/platform.js/blob/1.1.0/doc/README.md)
 
  * Added context objects support for  `platform.parse()`
@@ -42,7 +68,7 @@
  * Added detection of correct global variable in Browserified module
  * Prevented Browserify from erroring during compilation
 
-## <sup>1.0.0</sup>
+## 1.0.0
 #### *Aug. 18, 2012* — [Diff](https://github.com/bestiejs/platform.js/compare/a175fc9bea02675151e5cdbbbf2bb48dc22b86e4...1.0.0) — [Docs](https://github.com/bestiejs/platform.js/blob/1.0.0/doc/README.md)
  * Made `platform.os` an object
  * Changed AMD module name back to anonymous
@@ -53,7 +79,7 @@
  * Renamed `"Fennec"` to `"Firefox Mobile"`
  * Detected Opera Mini/ Mobile desktop modes
 
-## <sup>1.0.0-pre</sup>
+## 1.0.0-pre
 #### *Mar. 1, 2012* — [Diff](https://github.com/bestiejs/platform.js/compare/0.4.0...a175fc9bea02675151e5cdbbbf2bb48dc22b86e4) — [Docs](https://github.com/bestiejs/platform.js/blob/a175fc9bea02675151e5cdbbbf2bb48dc22b86e4/doc/README.md)
 
  * Removed `platform.noConflict`
@@ -62,7 +88,7 @@
  * Fixed parsing of WebKit build numbers
  * Added detection of CPU architecture on server-side JavaScript environments
 
-## <sup>0.4.0</sup>
+## 0.4.0
 #### *Nov. 22, 2011* — [Diff](https://github.com/bestiejs/platform.js/compare/0.3.1...0.4.0) — [Docs](https://github.com/bestiejs/platform.js/blob/0.4.0/docs/README.md)
 
  * Added `platform.ua`
@@ -74,12 +100,12 @@
  * Fixed `platform.parse` inconsistencies in Opera
  * Improved Opera Mobile detection
 
-## <sup>0.3.1</sup>
+## 0.3.1
 #### *Nov. 13, 2011* — [Diff](https://github.com/bestiejs/platform.js/compare/0.3.0...0.3.1) — [Docs](https://github.com/bestiejs/platform.js/blob/0.3.1/docs/README.md)
 
  * Improved formatting of `platform.os`
 
-## <sup>0.3.0</sup>
+## 0.3.0
 #### *Nov. 13, 2011* — [Diff](https://github.com/bestiejs/platform.js/compare/0.2.0...0.3.0) — [Docs](https://github.com/bestiejs/platform.js/blob/0.3.0/docs/README.md)
 
  * Added `platform.parse`, `platform.prerelease` and `platform.manufacturer`
@@ -95,7 +121,7 @@
  * Improved Narwhal/Ringo detection
  * Added support for `like Chrome 17+`-style descriptions and update Chrome build info
 
-## <sup>0.2.0</sup>
+## 0.2.0
 #### *Jun. 7, 2011* — [Diff](https://github.com/bestiejs/platform.js/compare/0.1.337...0.2.0) — [Docs](https://github.com/bestiejs/platform.js/blob/0.2.0/docs/README.md)
 
  * Renamed Platform.js to platform.js
@@ -105,7 +131,7 @@
  * Fixed issue with Ringo detection
  * Simplified IE platform preview detection
 
-## <sup>0.1.337</sup>
+## 0.1.337
 #### *Jun. 3, 2011* — [Diff](https://github.com/bestiejs/platform.js/compare/1e98836d5bddb94d0f1bb651ce858e5592810ec4...0.1.337) — [Docs](https://github.com/bestiejs/platform.js/blob/0.1.337/docs/README.md)
 
  * Initial release
