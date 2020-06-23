@@ -1,7 +1,7 @@
 ## Coming to v2.0.0
 
  * Place more common consumer Windows OS names before Windows Server names *([#112](https://github.com/bestiejs/platform.js/issues/112))*
- * Rename "Microsoft Edge" to "Edge"
+ * Rename "Mac OS X" to "macOS" ([#149](https://github.com/bestiejs/platform.js/issues/149))
 
 ## Coming to v1.4.0
 
@@ -10,4 +10,4 @@
 
 ## Implemented
 
- * Added a `runInContext` method *([#45](https://github.com/bestiejs/platform.js/issues/45), v1.1.0)*
+ * Allowed `platform.parse` to accept a context object *([#45](https://github.com/bestiejs/platform.js/issues/45), v1.1.0)*
